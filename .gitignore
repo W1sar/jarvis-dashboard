@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-pages
+out
+public/jarvis-memory.json
+public/jarvis-memory.enc.json
+jarvis-memory.example.json
+.jarvis-pass
+*.log
+tsconfig.tsbuildinfo
+.claude
